@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Car Information</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .container { max-width: 600px; margin: auto; }
+        .car-make { font-weight: bold; }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Car Information</h1>
+    <div>
+        <h2>Cars List</h2>
+        <ul>
+            {% for car in cars %}
+            <li>
+                <span class="car-make">
+                    {{ car.CAR_BRAND.BRAND_NAME }} {{ car.CAR_NAME }} ({{ car.CAR_MODEL }})
+                </span>
+                -
+                <span class="car-details">
+                    ${{ car.CAR_PRICE }}
+                </span>
+            </li>
+            {% endfor %}
+        </ul>
+    </div>
+</div>
+</body>
+</html>
